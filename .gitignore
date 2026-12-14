@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!bridge.py
+!Code.gs
+!test_bridge.py
+!test_sheet.js
+!demo/
+!demo/checks.json
+!demo/brief.md
